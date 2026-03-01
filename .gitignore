@@ -1,4 +1,6 @@
-# Allow only ipynb files
+
 *
 !*.ipynb
+!*.png
+!*.jpg
 !.gitignore
